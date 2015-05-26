@@ -6,7 +6,7 @@
 
 ## Tutorial
 * Welcome
-* Server Requirements
+* [Server Requirements](URL_to_wiki)
 * Getting Started
 * Datebase
 * Template
