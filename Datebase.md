@@ -1,5 +1,7 @@
 # Datebase
 
+## Quick
+
 ##### 1.Create a link to datebase with project's db config (`/conf/db.php`).
 ```php
 use pt\framework\db as db;
@@ -34,3 +36,9 @@ $row = $db -> prepare("SELECT * FROM `table` WHERE `id`=:id")
 ```php
 $row2 = $db -> execute(array(':id'=>2));
 ```
+
+## Config
+- dns : pdo's DSN to connect to the database
+- username 
+- password
+- charset : default "utf8"
