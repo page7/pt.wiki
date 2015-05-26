@@ -22,10 +22,11 @@ $db = db::init($newconfig);
 
 3. Execute a sql statement.
 ```php
-$row = $db -> prepare("SELECT * FROM `table` WHERE `id`=:id") -> execute(array(':id'=>1));
+$row = $db -> prepare("SELECT * FROM `table` WHERE `id`=:id") 
+           -> execute(array(':id'=>1));
 ```
-> If it's a select query, will return the selected rows;
-> A Update/Delete query, will return effect rows number;
+> If it's a select query, will return the selected rows;<br />
+> A Update/Delete query, will return effect rows number;<br />
 > A Insert query, will return last_insert_id or effect rows number;
 
 4. Execute a same query.
