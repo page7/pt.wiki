@@ -7,11 +7,11 @@
 ## Tutorial
 * Welcome
 * [Server Requirements](./Server-Requirements)
-* Getting Started
-* Datebase
-* Template
+* [Getting Started](./Getting-Started)
+* [Datebase](./Datebase)
+* [Template](./Template)
 * Debug
-* Route
+* [Route](./Route)
 * Log
 * Language
 
