@@ -1,0 +1,28 @@
+# Route
+
+## Quick
+1. Add route rule
+```php
+// use config 
+return array(
+    'routes' => array(
+        '/path/' => array(
+            'params'   => '$param1/$param2',
+            'callback' => 'class::method',
+        ),
+    ),
+);
+```
+or
+```php
+route::add('/path/', 'callback', '$param1/$param2');
+```
+> `callback` can be a method/function or anonymous function.<br />
+> `path` is a rule of pathinfo. like '/User/info/' or '/Product/' or '/'.<br />
+> `params` will put value into $_GET.<br />
+> example: <br />
+> 　　rule: '/Test/'; <br />
+> 　　params: '$method/id/$id/$page';<br />
+> 　　pathinfo: '/Test/abc/id/1/2';<br />
+> 　　callback will get 4 args: abc, id, 1, 2.<br />
+> 　　$_GET is array('method'=>'abc', 'id'=>1, 'page'=>2);
