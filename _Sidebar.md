@@ -20,3 +20,10 @@
 * Hook
 
 ## Tools
+* File
+* Image
+* Page
+* String
+* Upload
+* Action (hook)
+* Filter (hook)
