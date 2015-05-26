@@ -1,7 +1,6 @@
 # Datebase
 
-### Create a link to datebase with project's db config (`/conf/db.php`).
-
+##### 1.Create a link to datebase with project's db config (`/conf/db.php`).
 ```php
 use pt\framework\db as db;
 $db = db::init();
@@ -9,7 +8,8 @@ $db = db::init();
 $db = \pt\framework\db::init();
 ```
 
-### Create a link to other config.
+
+##### 2.Create a link to other config.
 ```php
 $newconfig = array(
     'dsn'               => 'mysql:dbname=demo;host=localhost:3306',
@@ -20,7 +20,7 @@ $newconfig = array(
 $db = db::init($newconfig);
 ```
 
-### Execute a sql statement.
+##### 3.Execute a sql statement.
 ```php
 $row = $db -> prepare("SELECT * FROM `table` WHERE `id`=:id") 
            -> execute(array(':id'=>1));
@@ -29,7 +29,8 @@ $row = $db -> prepare("SELECT * FROM `table` WHERE `id`=:id")
 > A Update/Delete query, will return effect rows number;<br />
 > A Insert query, will return last_insert_id or effect rows number;
 
-### Execute a same query.
+
+##### 4.Execute a same query.
 ```php
 $row2 = $db -> execute(array(':id'=>2));
 ```
