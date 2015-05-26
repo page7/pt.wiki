@@ -1,10 +1,14 @@
 # Getting Started
 
-##### 1. Copy `class`,`common`,`conf`,`language` folders and `common.php` into your project's folder.
+##### 1. Copy pt-framework in your project.
+Copy `class`,`common`,`conf`,`language` folders and `common.php` into your project's folder.
 
-##### 2. Create `log`, `template` folders in the project.
+##### 2. Create folders.
+Create `log`, `template` folders in the project (folders' name can be changed in config).<br />
+And set `log` folder writeable.
 
-##### 3. Create your first page, and coding this:
+##### 3. Create your first page
+And coding this:
 
 ```php
 // session start
