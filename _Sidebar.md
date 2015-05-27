@@ -10,6 +10,8 @@
 * [Datebase](./Datebase)
 * [Template](./Template)
 * Debug
+    * [Debug](./Debug)
+    * [Console](./Console)
 * [Route](./Route)
 * Log
 * Language
