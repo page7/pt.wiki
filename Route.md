@@ -1,7 +1,7 @@
 # Route
 
 ## Quick
-1. Add route rule
+##### 1. Add route rule
 ```php
 // use config 
 return array(
@@ -15,6 +15,7 @@ return array(
 ```
 or
 ```php
+use pt\framework\route as route;
 route::add('/path/', 'callback', '$param1/$param2');
 ```
 > `callback` can be a method/function or anonymous function.<br />
@@ -26,3 +27,9 @@ route::add('/path/', 'callback', '$param1/$param2');
 > 　　pathinfo: '/Test/abc/id/1/2';<br />
 > 　　callback will get 4 args: abc, id, 1, 2.<br />
 > 　　$_GET is array('method'=>'abc', 'id'=>1, 'page'=>2);
+
+
+##### 2. Execute
+```php
+route::init();
+```
