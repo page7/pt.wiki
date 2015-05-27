@@ -24,4 +24,4 @@ debug::trace();
 ```
 
 ## Config
-No have anything.
+Not have anything.
