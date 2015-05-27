@@ -11,7 +11,7 @@
 * [Datebase](./Datebase)
 * [Template](./Template)
 * Debug
-    * Debug
+    * [Debug](./Debug)
     * Console
 * [Route](./Route)
 * Log
