@@ -34,13 +34,14 @@ route::add('/path/', 'callback', '$param1/$param2');
 route::init();
 ```
 
+##### IMPORTANT
 > Nginx server need set PATH_INFO for fastcgi
 ```config
-location ~ .php
+location ~ \.php
 {
     set $path_info "";
     set $real_script_name $fastcgi_script_name;
-    if ($fastcgi_script_name ~ "^(.+?\.php)(/.+)$") {
+    if ($uri ~ "^(.+?\.php)(\/.+)$") {
          set $real_script_name $1;
          set $path_info $2;
     }
@@ -51,6 +52,6 @@ location ~ .php
 ```
 > And check your rewrite option. Like:
 ```config
-rewrite ^/(.*)$ /index.php/$1;
-# not /index.php 
+rewrite ^/(.*)$ /index.php last;
+# not "rewrite ^/(.*)$ /index.php; 
 ```
