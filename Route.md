@@ -52,5 +52,5 @@ location ~ \.php
 ```
 > And check your rewrite option. Like:
 ```config
-rewrite ^/(.*)$ /index.php/$1 last;
+rewrite ^/(.*)$ /index.php/$1;
 ```
