@@ -53,7 +53,7 @@ return array(
                     $_GET[$k] = empty($args[$i+1]) ? '' : $args[$i+1];
                 }
 
-				call_user_func("{$controller}:{$method}");
+		call_user_func("{$controller}::{$method}");
             },
         ),
     ),
