@@ -34,6 +34,33 @@ route::add('/path/', 'callback', '$param1/$param2');
 route::init();
 ```
 
+##### NOTE
+If you need a single entity framework, use route like :
+```php
+// use config 
+return array(
+    'routes' => array(
+        '/' => array(
+            'params'   => '',
+            'callback' => function()
+            {
+                $args = func_get_args();
+                $controller = $_GET['c'] = empty($args[0]) ? 'index' : $args[0];
+                $method     = $_GET['m'] = empty($args[1]) ? 'index' : $args[1];
+                for($i = 2; $i < count($args); $i=$i+2)
+                {
+                    $k = $args[$i];
+                    $_GET[$k] = empty($args[$i+1]) ? '' : $args[$i+1];
+                }
+
+				call_user_func("{$controller}:{$method}");
+            },
+        ),
+    ),
+);
+```
+
+
 ##### IMPORTANT
 > Nginx server need set PATH_INFO for fastcgi
 ```config
